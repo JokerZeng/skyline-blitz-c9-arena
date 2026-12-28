@@ -1,0 +1,19 @@
+{
+  "name": "skyline-blitz-c9-arena",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Skyline Blitz — 60-Second Cloud9 Esports Booth Arcade Mini-Game (Cloud9 x JetBrains Hackathon 2026)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  }
+}
