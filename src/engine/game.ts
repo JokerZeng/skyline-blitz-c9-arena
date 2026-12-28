@@ -31,6 +31,7 @@ import type {
 } from './types.ts';
 
 export interface HudSnapshot {
+  nowMs: number;
   running: boolean;
   attractMode: boolean;
   elapsedMs: number;
@@ -791,6 +792,7 @@ export class SkylineBlitzEngine {
     this.lastHudPushMs = this.nowMs;
     const overdriveRemainingMs = Math.max(0, this.overdriveUntilMs - this.nowMs);
     this.callbacks.onHudUpdate({
+      nowMs: this.nowMs,
       running: this.running,
       attractMode: this.attractMode,
       elapsedMs: this.elapsedMs,

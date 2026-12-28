@@ -140,7 +140,7 @@ function handleHudUpdate(hud: HudSnapshot): void {
   announcerStrip.textContent = hud.announcerText;
   announcerStrip.classList.toggle('visible', Boolean(hud.announcerText));
 
-  const now = performance.now();
+  const now = hud.nowMs;
   for (const ab of hud.abilities) {
     const ui = abilityButtons[ab.key];
     const remainSec = Math.max(0, (ab.readyAtMs - now) / 1000);
